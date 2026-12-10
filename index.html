@@ -1,0 +1,91 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>WILLIBOOSTER - Social Media Booster</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:#101010;color:white;font-family:Arial,sans-serif}
+header{background:#080808;padding:20px;text-align:center;border-bottom:2px solid #e52532}
+.logo{font-size:27px;font-weight:bold}
+.logo span{color:#ed2939}
+header p{color:#bbb;font-size:12px;margin-top:8px}
+.hero{text-align:center;padding:65px 20px;background:linear-gradient(140deg,#171717,#380b10)}
+.hero h1{font-size:34px;margin-bottom:15px}
+.hero h1 span{color:#ed2939}
+.hero p{color:#ddd;line-height:1.6}
+.btn{display:inline-block;background:#ed2939;color:white;padding:14px 24px;border-radius:7px;text-decoration:none;font-weight:bold;margin-top:22px;border:0}
+section{padding:35px 18px}
+h2{text-align:center;margin-bottom:25px}
+h2 span{color:#ed2939}
+.services{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}
+.card{background:#1d1d1d;padding:22px 12px;text-align:center;border:1px solid #333;border-radius:12px}
+.card .emoji{font-size:35px}
+.card h3{margin:12px 0 7px}
+.card p{color:#bbb;font-size:13px}
+.order{background:#1b1b1b;border-radius:12px;padding:20px}
+input,select{width:100%;padding:14px;margin:8px 0;background:#101010;color:white;border:1px solid #555;border-radius:7px}
+button{cursor:pointer}
+.order button{width:100%;background:#ed2939;color:white;padding:15px;border:0;border-radius:7px;font-weight:bold;margin-top:10px}
+footer{text-align:center;background:#080808;padding:25px;color:#aaa;font-size:13px}
+@media(min-width:650px){.services{grid-template-columns:repeat(4,1fr)}}
+</style>
+</head>
+<body>
+
+<header>
+<div class="logo">WILLI<span>BOOSTER</span></div>
+<p>SOCIAL MEDIA BOOSTER 🚀</p>
+</header>
+
+<div class="hero">
+<h1>Boostez votre <span>présence</span> en ligne !</h1>
+<p>Découvrez nos services digitaux pour développer votre visibilité sur les réseaux sociaux.</p>
+<a href="#services" class="btn">Découvrir nos services</a>
+</div>
+
+<section id="services">
+<h2>Nos <span>Services</span></h2>
+<div class="services">
+<div class="card"><div class="emoji">📘</div><h3>Facebook</h3><p>Visibilité et engagement.</p></div>
+<div class="card"><div class="emoji">🎵</div><h3>TikTok</h3><p>Développez votre audience.</p></div>
+<div class="card"><div class="emoji">📸</div><h3>Instagram</h3><p>Valorisez votre profil.</p></div>
+<div class="card"><div class="emoji">▶️</div><h3>YouTube</h3><p>Développez votre chaîne.</p></div>
+</div>
+</section>
+
+<section>
+<h2>Passer une <span>Commande</span></h2>
+<div class="order">
+<form id="orderForm">
+<input id="client" placeholder="Votre nom" required>
+<input id="email" type="email" placeholder="Votre adresse Gmail" required>
+<select id="network" required>
+<option value="">Choisir un réseau social</option>
+<option>Facebook</option>
+<option>TikTok</option>
+<option>Instagram</option>
+<option>YouTube</option>
+</select>
+<input id="service" placeholder="Service souhaité" required>
+<button type="submit">Envoyer ma demande</button>
+</form>
+</div>
+</section>
+
+<footer>
+<strong>WILLIBOOSTER</strong>
+<p>Votre partenaire digital.</p>
+<p>© 2026 WILLIBOOSTER - Tous droits réservés.</p>
+</footer>
+
+<script>
+document.getElementById("orderForm").addEventListener("submit",function(e){
+e.preventDefault();
+alert("Votre demande est prête ! La connexion au système de commandes sera ajoutée dans une prochaine étape.");
+});
+</script>
+</body>
+</html>
